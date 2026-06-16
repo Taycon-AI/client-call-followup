@@ -1,0 +1,63 @@
+{
+  "account": {
+    "name": "Acme Corp",
+    "gainsight_company_id": "",
+    "asana_project_id": "",
+    "slack_channel": "#acme-account",
+    "customer_contacts": [
+      { "name": "Jordan Lee", "email": "jordan.lee@acme.com" },
+      { "name": "Priya Shah", "email": "priya.shah@acme.com" }
+    ]
+  },
+  "call": {
+    "date": "2026-06-16",
+    "type": "status call",
+    "attendees_internal": [
+      { "name": "Sam", "email": "sam@yourco.com" }
+    ],
+    "attendees_customer": ["Jordan Lee", "Priya Shah"]
+  },
+  "summary": "Rollout moved to July 14 to give Acme room before their internal kickoff on the 20th. Acme will send sandbox credentials this week, which unblocks data migration testing. Migration window to be confirmed next Thursday.",
+  "decisions": [
+    "Rollout date moves from the original date to July 14",
+    "Reconnect next Thursday to confirm the data migration window"
+  ],
+  "risks": [
+    { "description": "Acme's integration admin (Marcus) is leaving in ~3 weeks; coverage and continuity not yet sorted.", "severity": "high" }
+  ],
+  "action_items": [
+    {
+      "task": "Send updated onboarding plan with the new July 14 dates",
+      "owner_name": "Sam",
+      "owner_email": "sam@yourco.com",
+      "due_date": "2026-06-18",
+      "side": "internal",
+      "notes": "Jordan wants it before their internal kickoff on the 20th."
+    },
+    {
+      "task": "Send sandbox credentials",
+      "owner_name": "Priya Shah",
+      "owner_email": "priya.shah@acme.com",
+      "due_date": "",
+      "side": "customer",
+      "notes": "Unblocks data migration testing."
+    },
+    {
+      "task": "Confirm continuity plan for the integration after Marcus departs",
+      "owner_name": "Sam",
+      "owner_email": "sam@yourco.com",
+      "due_date": "",
+      "side": "internal",
+      "notes": "Tie to the high-severity admin-departure risk."
+    }
+  ],
+  "next_steps": [
+    "Reconvene next Thursday to lock the data migration window"
+  ],
+  "follow_up_email": {
+    "to": ["jordan.lee@acme.com", "priya.shah@acme.com"],
+    "cc": [],
+    "subject": "",
+    "body": ""
+  }
+}

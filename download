@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+*.pem
+*.key
+
+# Local working output
+review/
+call_summary.json
+ACCOUNT_HISTORY.md
+
+# Idempotency ledger (records what was pushed per call)
+.pushed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

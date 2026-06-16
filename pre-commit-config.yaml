@@ -1,0 +1,19 @@
+# Install pre-commit (`pip install pre-commit`) then `pre-commit install`.
+# After that, the secret scan runs automatically on every commit and blocks it
+# if anything looks like a live token or a checked-in .env.
+repos:
+  - repo: local
+    hooks:
+      - id: scan-secrets
+        name: scan for secrets
+        entry: python scripts/scan_secrets.py
+        language: system
+        pass_filenames: false
+        always_run: true
+
+  # Optional, recommended for teams: a dedicated secret scanner with broader
+  # rules. Uncomment if you have gitleaks available.
+  # - repo: https://github.com/gitleaks/gitleaks
+  #   rev: v8.18.4
+  #   hooks:
+  #     - id: gitleaks
